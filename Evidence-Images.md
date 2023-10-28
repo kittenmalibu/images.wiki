@@ -1,0 +1,12 @@
+[Letter 1](https://i.c97.org/ai/272778/aux-1513577947-20770072_1620562114642453_7469519988792329785_n.jpg)
+[Letter 2](https://i.c97.org/ai/272778/aux-1513578334-20799368_1620562227975775_7144625187865111215_n.jpg)
+[Certificate 1](https://i.c97.org/ai/272778/aux-1513577958-5.jpg)
+[Certificate 2](https://i.c97.org/ai/272778/aux-1513577958-6.jpg)
+[Certificate 3](https://i.c97.org/ai/272778/aux-1513577958-7.jpg)
+[Certificate 4](https://i.c97.org/ai/272778/aux-1513577958-8.jpg)
+[Letter 3](https://i.c97.org/ai/272778/aux-1513577958-9.jpg)
+[Note 1](https://i.c97.org/ai/272778/aux-1513577958-10.jpg)
+[Note 2](https://i.c97.org/ai/272778/aux-1513578231-333.jpg)
+
+[Letter 3](https://i2-prod.mirror.co.uk/incoming/article11682463.ece/ALTERNATES/n310p/PAY-Quote-about-the-ruling-of-Moscow-City-Court-about-researching-foreing-servers_Facebook.jpg)
+[Letter 4](https://i2-prod.mirror.co.uk/incoming/article11682464.ece/ALTERNATES/n310p/PAY-FSB-Act-of-researching-the-server-in-the-UK_Facebook.jpg)
